@@ -72,7 +72,7 @@ result = pd.DataFrame({'Accuracy': accuracy, 'Recall': recall, 'Roc_Auc': roc_au
 print(result)
 
 # Save the model in the 'model' directory
-model_dir = "/Users/puneet/Documents/Projects/churnPrediction/model"
+model_dir = "model"
 if not os.path.exists(model_dir):
     os.makedirs(model_dir)
 
